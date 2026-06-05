@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there, I'm Dorcas👋
 
-<!--
-**Dorcie79/Dorcie79** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🌐 Currently working on Web Development projects
+- 🎨 Learning UI/UX Design and Graphic Design
+- 💻 Building responsive websites and web applications
+- 🌱 Expanding my skills in modern web technologies
+- 🚀 Passionate about creating beautiful and functional digital experiences
 
-Here are some ideas to get you started:
+## 🔭 Current Projects
+- Personal Portfolio Website
+- Frontend Development Projects
+- UI/UX Design Concepts
+- GitHub Portfolio Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+- Figma
+- Canva
+
+## 🤝 Looking to Collaborate On
+- Web Development Projects
+- UI/UX Design Projects
+- Open Source Projects
+
+## 📫 How to Reach Me
+- GitHub: @Dorcie79
+
+## ⚡ Fun Fact
+I enjoy turning creative ideas into beautiful and user-friendly websites.
